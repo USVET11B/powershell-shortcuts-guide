@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PowerShell & Command Prompt Shortcuts Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 30px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            padding: 40px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #667eea;
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 1.2em;
+            margin-bottom: 40px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .category {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .category:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .category h2 {
+            color: #667eea;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .icon {
+            font-size: 1.5em;
+        }
+
+        .shortcut-item {
+            background: white;
+            padding: 12px 15px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .key {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 0.9em;
+            min-width: 150px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(102, 126, 234, 0.3);
+        }
+
+        .description {
+            color: #333;
+            flex: 1;
+            font-size: 1em;
+        }
+
+        .tip-box {
+            background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);
+            border-radius: 15px;
+            padding: 25px;
+            margin-top: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .tip-box h3 {
+            color: #d63031;
+            font-size: 1.8em;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .tip-box ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .tip-box li {
+            background: white;
+            padding: 12px 15px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            color: #333;
+            font-size: 1.1em;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .tip-box li:before {
+            content: "💡 ";
+            margin-right: 10px;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+            }
+            .category:hover {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>⌨️ PowerShell & Command Prompt Shortcuts ⌨️</h1>
+        <p class="subtitle">Your Easy Reference Guide to Command Line Magic! ✨</p>
+
+        <div class="grid">
+            <!-- Navigation & Editing -->
+            <div class="category">
+                <h2><span class="icon">🧭</span> Navigation & Editing</h2>
+                <div class="shortcut-item">
+                    <div class="key">Home</div>
+                    <div class="description">Go to start of line</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">End</div>
+                    <div class="description">Go to end of line</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">Ctrl + ←/→</div>
+                    <div class="description">Jump one word left/right</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">Ctrl + Home</div>
+                    <div class="description">Jump to very beginning</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">Ctrl + End</div>
+                    <div class="description">Jump to very end</div>
+                </div>
+            </div>
+
+            <!-- Editing Commands -->
+            <div class="category">
+                <h2><span class="icon">✂️</span> Copy, Cut & Paste</h2>
+                <div class="shortcut-item">
+                    <div class="key">Ctrl + C</div>
+                    <div class="description">Copy text (or stop command)</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">Ctrl + V</div>
+                    <div class="description">Paste text</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">Ctrl + X</div>
+                    <div class="description">Cut selected text</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">Ctrl + A</div>
+                    <div class="description">Select all text on line</div>
+                </div>
+            </div>
+
+            <!-- Deletion -->
+            <div class="category">
+                <h2><span class="icon">🗑️</span> Delete & Remove</h2>
+                <div class="shortcut-item">
+                    <div class="key">Backspace</div>
+                    <div class="description">Delete letter before cursor</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">Delete</div>
+                    <div class="description">Delete letter after cursor</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">Ctrl + Backspace</div>
+                    <div class="description">Delete word before cursor</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">Ctrl + Delete</div>
+                    <div class="description">Delete word after cursor</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">Esc</div>
+                    <div class="description">Clear entire line</div>
+                </div>
+            </div>
+
+            <!-- History -->
+            <div class="category">
+                <h2><span class="icon">📜</span> Command History</h2>
+                <div class="shortcut-item">
+                    <div class="key">↑ Up Arrow</div>
+                    <div class="description">Previous command</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">↓ Down Arrow</div>
+                    <div class="description">Next command</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">F7</div>
+                    <div class="description">Show history menu</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">F8</div>
+                    <div class="description">Search backwards in history</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">Alt + F7</div>
+                    <div class="description">Clear all history</div>
+                </div>
+            </div>
+
+            <!-- Tab Completion -->
+            <div class="category">
+                <h2><span class="icon">🎯</span> Auto-Complete</h2>
+                <div class="shortcut-item">
+                    <div class="key">Tab</div>
+                    <div class="description">Complete command/file (forward)</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">Shift + Tab</div>
+                    <div class="description">Complete command/file (backward)</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">Ctrl + Space</div>
+                    <div class="description">Show all possible completions</div>
+                </div>
+            </div>
+
+            <!-- Screen Control -->
+            <div class="category">
+                <h2><span class="icon">🖥️</span> Screen Control</h2>
+                <div class="shortcut-item">
+                    <div class="key">Ctrl + L</div>
+                    <div class="description">Clear screen (same as 'cls')</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">Alt + Enter</div>
+                    <div class="description">Toggle fullscreen mode</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">Ctrl + S</div>
+                    <div class="description">Pause screen output</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">Ctrl + Q</div>
+                    <div class="description">Resume screen output</div>
+                </div>
+            </div>
+
+            <!-- Special Commands -->
+            <div class="category">
+                <h2><span class="icon">⚡</span> Special Commands</h2>
+                <div class="shortcut-item">
+                    <div class="key">Ctrl + C</div>
+                    <div class="description">Stop/cancel current command</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">Ctrl + Break</div>
+                    <div class="description">Force stop execution</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">Insert</div>
+                    <div class="description">Toggle insert/overwrite mode</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">F1</div>
+                    <div class="description">Show command help</div>
+                </div>
+            </div>
+
+            <!-- PSReadLine Enhanced -->
+            <div class="category">
+                <h2><span class="icon">🚀</span> PSReadLine Power Moves</h2>
+                <div class="shortcut-item">
+                    <div class="key">Ctrl + D</div>
+                    <div class="description">Delete character or exit</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">Ctrl + W</div>
+                    <div class="description">Delete word before cursor</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">Ctrl + U</div>
+                    <div class="description">Delete from cursor to start</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">Ctrl + K</div>
+                    <div class="description">Delete from cursor to end</div>
+                </div>
+                <div class="shortcut-item">
+                    <div class="key">Alt + .</div>
+                    <div class="description">Insert last argument</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tip-box">
+            <h3>🌟 Quick Tips & Tricks</h3>
+            <ul>
+                <li><strong>Check PSReadLine:</strong> Type <code>Get-Module PSReadLine</code></li>
+                <li><strong>View all shortcuts:</strong> Type <code>Get-PSReadLineKeyHandler</code></li>
+                <li><strong>Customize shortcuts:</strong> Use <code>Set-PSReadLineKeyHandler</code></li>
+                <li><strong>Multi-line editing:</strong> Use <code>Shift + Enter</code> for new line</li>
+                <li><strong>See all key bindings:</strong> Type <code>Get-PSReadLineKeyHandler | Out-GridView</code></li>
+            </ul>
+        </div>
+
+        <p style="text-align: center; margin-top: 30px; color: #666; font-size: 1.1em;">
+            🎨 Print this page or take a screenshot for easy reference! 📸
+        </p>
+    </div>
+</body>
+</html>
